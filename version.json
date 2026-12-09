@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "1.8.0",
-  "publiee_le": "2026-11-28",
-  "resume": "Analyse d'une alarme passée et archive commune des cartes et de la météo.",
-  "ou": "Release GitHub v1.8.0"
+  "version": "1.9.0",
+  "publiee_le": "2026-12-09",
+  "resume": "Météo préparée par le NAS et lue dans un dossier de dépôt synchronisé : plus de requête automatique à Open-Meteo.",
+  "ou": "Release GitHub v1.9.0"
 }

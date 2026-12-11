@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "1.10.0",
+  "version": "1.11.0",
   "publiee_le": "2026-12-11",
-  "resume": "Le poste garde la météo définitive qu'il a chargée : une alarme de ces jours s'analyse plus tard hors ligne, même sans NAS.",
-  "ou": "Release GitHub v1.10.0"
+  "resume": "L'étalonnage Hepburn s'appuie sur tout l'historique météo : table stable, période et nombre de cartes affichés au pied de page.",
+  "ou": "Release GitHub v1.11.0"
 }

@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "1.9.0",
-  "publiee_le": "2026-12-09",
-  "resume": "Météo préparée par le NAS et lue dans un dossier de dépôt synchronisé : plus de requête automatique à Open-Meteo.",
-  "ou": "Release GitHub v1.9.0"
+  "version": "1.10.0",
+  "publiee_le": "2026-12-11",
+  "resume": "Le poste garde la météo définitive qu'il a chargée : une alarme de ces jours s'analyse plus tard hors ligne, même sans NAS.",
+  "ou": "Release GitHub v1.10.0"
 }
